@@ -1,1 +1,40 @@
+# Operating-system files
 .DS_Store
+Thumbs.db
+
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.coverage
+/htmlcov/
+
+# Local test data
+/user_data/
+/test-data/
+/private-fixtures/
+/calibre-library/
+/calibre-config/
+
+# Build and release output
+/release/
+/DeDRM_plugin_temp/
+/DeDRM_plugin.zip
+/Obok_plugin.zip
+/DeDRM_tools.zip
+/DeDRM_tools_*.zip
+
+# Protected/local ebook material and device credentials
+*.kfx
+*.kfx-zip
+*.sdr/
+*.voucher
+*.k4i
+*.k4a
+*.key
+*.pem
+*.p12
+*.pfx
+dedrm.json
+metadata.db
+metadata_db_prefs_backup.json

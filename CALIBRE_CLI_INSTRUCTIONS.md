@@ -3,6 +3,11 @@
 If you prefer the Calibre CLI instead of the GUI, follow this guide to
 install and use the DeDRM plugin.
 
+For this experimental fork, build the local release first with
+`python3 make_release.py 10.0.9` as described in the repository
+[development notes](CONTRIBUTING.md). The upstream release link below is
+provided for comparison and is not a release of this fork.
+
 This guide assumes you are on Linux, but it may very well work on other
 platforms.
 
@@ -12,17 +17,18 @@ platforms.
    - Follow [Calibre's installation instructions](https://calibre-ebook.com/download_linux)
 
 #### Install plugins
-  - Download the DeDRM `.zip` archive from DeDRM_tools'
-     [latest release](https://github.com/apprenticeharper/DeDRM_tools/releases/latest).
+   - Download the upstream DeDRM `.zip` archive from noDRM's
+     [latest release](https://github.com/noDRM/DeDRM_tools/releases/latest),
+     or use the locally generated archive for this fork.
      Then unzip it.
   - Add the DeDRM plugin to Calibre:
      ```
      cd *the unzipped DeDRM_tools folder*
-     calibre-customize --add DeDRM_calibre_plugin/DeDRM_plugin.zip
+     calibre-customize --add DeDRM_plugin.zip
      ```
   - Add the Obok plugin:
     ```
-    calibre-customize --add Obok_calibre_plugin/obok_plugin.zip
+    calibre-customize --add Obok_plugin.zip
     ```
 
 #### Enter your keys
